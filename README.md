@@ -1,0 +1,2 @@
+# HEXAWARE_WEEK-2-ASSIGNMENTS
+MySQL Assignments
